@@ -15,6 +15,7 @@ Eleva is a full-stack AI interview preparation platform. It analyzes your resume
 - **History** of past sessions
 - **Learning roadmap** based on your weak areas
 - **PDF reports** of your performance
+- <img width="1600" height="877" alt="WhatsApp Image 2026-12-19 at 12 01 23 PM" src="https://github.com/user-attachments/assets/09ce8482-f45c-41b6-b063-4d721554d4ba" />
 
 ## Tech Stack
 
