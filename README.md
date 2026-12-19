@@ -4,7 +4,7 @@
 
 Eleva is a full-stack AI interview preparation platform. It analyzes your resume, runs tailored mock interviews, gives detailed feedback, and builds a personalized learning roadmap.
 
-> Source code is private. A live walkthrough or code review is available on request.
+> Source code is private.
 
 ## Features
 
@@ -20,6 +20,3 @@ Eleva is a full-stack AI interview preparation platform. It analyzes your resume
 
 Next.js, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, ChromaDB, Gemini, OpenAI, JWT authentication
 
-## Contact
-
-Masooma | [Email](syedahmasoomabatool@gmail.com)
