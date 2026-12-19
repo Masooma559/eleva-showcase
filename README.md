@@ -4,9 +4,6 @@
 
 Eleva is a full-stack AI interview preparation platform. It analyzes your resume, runs adaptive mock interviews, gives instant feedback, and builds a personalized learning roadmap to close your skill gaps.
 
-![Eleva](<img width="1600" height="877" alt="login" src="https://github.com/user-attachments/assets/c63f253c-55fb-4168-94d9-6d098a074db9" />
-)
-
 > Source code is private.
 
 ## Features
